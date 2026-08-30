@@ -14,8 +14,12 @@
 이 저장소의 Skill 폴더 전체를 Codex가 탐색하는 사용자 전역 경로에 복사합니다. `CODEX_HOME`을 설정한 환경에서는 그 경로를 우선 사용합니다.
 
 ```bash
-mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R education-webapp-redesign "${CODEX_HOME:-$HOME/.codex}/skills/education-webapp-redesign"
+git clone https://github.com/WBmaker2/education-webapp-redesign-skill.git education-webapp-redesign-skill
+REPO_DIR="$PWD/education-webapp-redesign-skill"
+INSTALL_DIR="${CODEX_HOME:-$HOME/.codex}/skills/education-webapp-redesign"
+mkdir -p "$INSTALL_DIR"
+cp "$REPO_DIR/SKILL.md" "$REPO_DIR/LICENSE" "$REPO_DIR/README.md" "$INSTALL_DIR/"
+cp -R "$REPO_DIR/agents" "$REPO_DIR/references" "$REPO_DIR/scripts" "$INSTALL_DIR/"
 ```
 
 또는 저장소를 받은 뒤 `SKILL.md`, `agents/`, `references/`, `scripts/`가 함께 있는 이 패키지 디렉터리를 사용자 전역 Skill 경로에 설치합니다. 프로젝트에만 적용하려면 대상 앱의 `.agents/skills/education-webapp-redesign/` 아래에 복사할 수 있습니다.
