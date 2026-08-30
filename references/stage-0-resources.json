@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "allowedHosts": [
+    "codeload.github.com"
+  ],
+  "resources": [
+    {
+      "id": "impeccable",
+      "skillName": "impeccable",
+      "repository": "pbakaus/impeccable",
+      "ref": "b0594c72d18006b5865c70eb3a97e8b04064e600",
+      "archiveUrl": "https://codeload.github.com/pbakaus/impeccable/tar.gz/b0594c72d18006b5865c70eb3a97e8b04064e600",
+      "archiveSha256": "7b3fb0692e3a4cd9573734f75a40e74026052932c57face1aa1b080427e4386b",
+      "sourcePrefix": ".agent/skills/impeccable/",
+      "include": [
+        "SKILL.md",
+        "reference/",
+        "scripts/"
+      ],
+      "requiredFiles": [
+        "SKILL.md"
+      ],
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://github.com/pbakaus/impeccable/blob/b0594c72d18006b5865c70eb3a97e8b04064e600/LICENSE",
+        "file": "LICENSE",
+        "noticeFile": "NOTICE.md"
+      }
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "skillName": "ui-ux-pro-max",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "8bd29e775453ebcae52b6e6514fbf134df0c5770",
+      "archiveUrl": "https://codeload.github.com/nextlevelbuilder/ui-ux-pro-max-skill/tar.gz/8bd29e775453ebcae52b6e6514fbf134df0c5770",
+      "archiveSha256": "4516deaaafeacadc1c373b63c43fd580b2446f65cdc990a0e5f9a522cedf7b52",
+      "sourcePrefix": ".claude/skills/ui-ux-pro-max/",
+      "include": [
+        "SKILL.md",
+        "data/",
+        "references/",
+        "scripts/"
+      ],
+      "requiredFiles": [
+        "SKILL.md",
+        "scripts/search.py"
+      ],
+      "metadataOverlayFile": "ui-ux-pro-max-openai.yaml",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8bd29e775453ebcae52b6e6514fbf134df0c5770/LICENSE",
+        "file": "LICENSE"
+      }
+    },
+    {
+      "id": "redesign-existing-projects",
+      "skillName": "redesign-existing-projects",
+      "repository": "Leonxlnx/taste-skill",
+      "ref": "ccbc15639c97057cbfcf32ecebc38ef716e4bb37",
+      "archiveUrl": "https://codeload.github.com/Leonxlnx/taste-skill/tar.gz/ccbc15639c97057cbfcf32ecebc38ef716e4bb37",
+      "archiveSha256": "aca57bda13d97d90e0229f55fd895e2492ae5ecf7aa59b52a89ccbce805f23e6",
+      "sourcePrefix": "skills/redesign-skill/",
+      "include": [
+        "SKILL.md"
+      ],
+      "requiredFiles": [
+        "SKILL.md"
+      ],
+      "license": {
+        "spdx": "MIT",
+        "url": "https://github.com/Leonxlnx/taste-skill/blob/ccbc15639c97057cbfcf32ecebc38ef716e4bb37/LICENSE",
+        "file": "LICENSE"
+      }
+    }
+  ]
+}

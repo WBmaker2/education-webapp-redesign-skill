@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+work/education-webapp-redesign-stage0-report.md
+work/education-webapp-redesign-uiux-report.json
+.stage0/
+
+# Local installation, validation artifacts, and planning notes
+.agents/
+outputs/
+work/

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Education Web App Redesign"
+  short_description: "Safely redesign an educational web app"
+  default_prompt: "Use $education-webapp-redesign, starting with Stage 0 resource verification, to audit and redesign this educational web app safely."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "UI UX Pro Max"
+  short_description: "Generate UI/UX design systems and guidance"
+  default_prompt: "Use $ui-ux-pro-max to generate a verified design system for this app."
+
+policy:
+  allow_implicit_invocation: true
