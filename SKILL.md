@@ -230,5 +230,5 @@ lint/typecheck/tests/build와 브라우저 학습자 흐름 검증 순서로 진
 Skill 자체는 다음으로 검증합니다.
 
 ```bash
-python3 /Users/kimhongnyeon/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/education-webapp-redesign
+python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/education-webapp-redesign
 ```
